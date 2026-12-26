@@ -18,6 +18,18 @@ Complete this table after training the baseline model (Problem 2). Include the s
 | :--- | ---: | ---: | ---: |
 | Baseline (Problem 2) | 8.1753 | 8.0282 | 4,902,400 |
 
+### Problem 3: temperature scaling
+
+| Method / change (optional) | Validation PPL ↓ | Parameters |
+| :--- | ---: | ---: |
+| Baseline (Problem 2) | 8.1753 | 4,902,400 |
+| Temperature scaling (T = 0.99, no retraining) | 8.1748 | 4,902,400 |
+
+```bash
+python temperature_scaling.py
+python evaluate.py --module model_refined --checkpoint runs/refinement/best.pt --split val
+```
+
 **Report:** [Final report PDF](report/final_report.pdf) (create the `report/` directory yourself).
 
 **Best checkpoint:** [best.pt](runs/baseline/best.pt)
